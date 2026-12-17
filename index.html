@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MARCO TOSS LINE — Official Telegram</title>
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1041826712295014');
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1041826712295014&ev=PageView&noscript=1" />
+  </noscript>
+  <!-- End Meta Pixel Code -->
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at top, #1b1f3b 0%, #090b14 65%, #05060b 100%);
+      color: #ffffff;
+      padding: 20px;
+    }
+    .card {
+      width: 100%;
+      max-width: 400px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 36px 24px;
+      text-align: center;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: #38bdf8;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      margin-bottom: 10px;
+      background: linear-gradient(90deg, #ffffff, #38bdf8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .subtitle {
+      font-size: 15px;
+      line-height: 1.5;
+      color: #cbd5e1;
+      margin-bottom: 24px;
+    }
+    .stats {
+      display: flex;
+      justify-content: space-between;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 14px;
+      padding: 14px 12px;
+      margin-bottom: 26px;
+    }
+    .stat-item { flex: 1; }
+    .stat-num { font-size: 18px; font-weight: 800; color: #38bdf8; }
+    .stat-label { font-size: 11px; color: #94a3b8; margin-top: 2px; text-transform: uppercase; }
+    .cta-btn {
+      width: 100%;
+      border: none;
+      border-radius: 999px;
+      padding: 16px 24px;
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      color: #05060b;
+      background: linear-gradient(90deg, #38bdf8, #00e5ff);
+      cursor: pointer;
+      box-shadow: 0 0 24px rgba(0, 229, 255, 0.45);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      animation: pulse 2s infinite;
+    }
+    .cta-btn:active { transform: scale(0.97); }
+    .cta-btn:disabled { opacity: 0.7; cursor: wait; animation: none; }
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 0 18px rgba(0, 229, 255, 0.4); }
+      50% { box-shadow: 0 0 32px rgba(0, 229, 255, 0.75); }
+    }
+    .note {
+      font-size: 12px;
+      color: #64748b;
+      margin-top: 16px;
+    }
+    .error {
+      display: none;
+      margin-top: 12px;
+      font-size: 13px;
+      color: #f87171;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="badge">Verified Channel</div>
+    <h1>MARCO TOSS LINE</h1>
+    <p class="subtitle">
+      Join the official Telegram community for daily toss updates, match insights, and fast alerts.
+    </p>
+
+    <div class="stats">
+      <div class="stat-item">
+        <div class="stat-num">FREE</div>
+        <div class="stat-label">Instant Entry</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">24/7</div>
+        <div class="stat-label">Live Updates</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">100%</div>
+        <div class="stat-label">Official</div>
+      </div>
+    </div>
+
+    <button id="joinBtn" class="cta-btn" onclick="joinTelegram()">
+      JOIN TELEGRAM NOW
+    </button>
+    <div id="errorMsg" class="error">Something went wrong. Please try again.</div>
+    <p class="note">Tap the button above to request instant access
