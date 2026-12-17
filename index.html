@@ -1,5 +1,4 @@
-
-      \<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -157,7 +156,7 @@
     </div>
 
     <button id="joinBtn" class="cta-btn">JOIN TELEGRAM NOW</button>
-    <div id="errorMsg" class="error">Something went wrong. Please try again.</div>
+    <div id="errorMsg" class="error"></div>
     <p class="note">Tap the button above to request instant access</p>
   </div>
 
@@ -179,18 +178,16 @@
         });
 
         const data = await response.json();
-
-        // Checks common JSON keys returned by Telegram invite APIs
         const inviteUrl = data.inviteLink || data.invite_link || data.link || data.url;
 
         if (response.ok && inviteUrl) {
           window.location.href = inviteUrl;
         } else {
-          throw new Error(data.error || "Failed to generate invite link");
+          throw new Error(data.error || "Something went wrong. Please try again.");
         }
       } catch (err) {
         console.error("Invite Error:", err);
-        errorMsg.textContent = "Something went wrong. Please try again.";
+        errorMsg.textContent = err.message || "Something went wrong. Please try again.";
         errorMsg.style.display = "block";
         joinBtn.disabled = false;
         joinBtn.textContent = "JOIN TELEGRAM NOW";
