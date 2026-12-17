@@ -1,127 +1,139 @@
-<!DOCTYPE html>
+
+      \<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MARCO TOSS LINE — Official Telegram</title>
-
-  <!-- Meta Pixel Code -->
-  <script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '1041826712295014');
-    fbq('track', 'PageView');
-  </script>
-  <noscript>
-    <img height="1" width="1" style="display:none"
-      src="https://www.facebook.com/tr?id=1041826712295014&ev=PageView&noscript=1" />
-  </noscript>
-  <!-- End Meta Pixel Code -->
-
+  <title>MARCO TOSS LINE — Official</title>
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
     body {
+      background: radial-gradient(circle at top, #0d2137 0%, #050b14 100%);
+      color: #ffffff;
       min-height: 100vh;
       display: flex;
       align-items: center;
       justify-content: center;
-      background: radial-gradient(circle at top, #1b1f3b 0%, #090b14 65%, #05060b 100%);
-      color: #ffffff;
       padding: 20px;
     }
+
     .card {
-      width: 100%;
-      max-width: 400px;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(13, 27, 45, 0.85);
+      border: 1px solid rgba(56, 189, 248, 0.25);
       border-radius: 24px;
       padding: 36px 24px;
+      max-width: 400px;
+      width: 100%;
       text-align: center;
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
     }
+
     .badge {
       display: inline-block;
-      font-size: 12px;
+      background: rgba(14, 165, 233, 0.15);
+      color: #38bdf8;
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      font-size: 11px;
       font-weight: 700;
       letter-spacing: 1px;
-      text-transform: uppercase;
-      color: #38bdf8;
-      background: rgba(56, 189, 248, 0.12);
-      border: 1px solid rgba(56, 189, 248, 0.3);
       padding: 6px 14px;
       border-radius: 999px;
       margin-bottom: 18px;
+      text-transform: uppercase;
     }
+
     h1 {
-      font-size: 28px;
+      font-size: 26px;
       font-weight: 800;
       letter-spacing: 0.5px;
-      margin-bottom: 10px;
-      background: linear-gradient(90deg, #ffffff, #38bdf8);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
+      margin-bottom: 12px;
     }
+
     .subtitle {
-      font-size: 15px;
+      color: #94a3b8;
+      font-size: 14px;
       line-height: 1.5;
-      color: #cbd5e1;
-      margin-bottom: 24px;
+      margin-bottom: 26px;
     }
+
     .stats {
       display: flex;
       justify-content: space-between;
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: 14px;
-      padding: 14px 12px;
+      gap: 8px;
       margin-bottom: 26px;
     }
-    .stat-item { flex: 1; }
-    .stat-num { font-size: 18px; font-weight: 800; color: #38bdf8; }
-    .stat-label { font-size: 11px; color: #94a3b8; margin-top: 2px; text-transform: uppercase; }
+
+    .stat-box {
+      flex: 1;
+      background: rgba(255, 255, 255, 0.03);
+      border: 0.8px solid rgba(255, 255, 255, 0.1);
+      border-radius: 14px;
+      padding: 14px 8px;
+    }
+
+    .stat-value {
+      color: #38bdf8;
+      font-size: 15px;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+
+    .stat-label {
+      color: #64748b;
+      font-size: 10px;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+
     .cta-btn {
       width: 100%;
+      background: linear-gradient(90deg, #0284c7, #38bdf8);
+      color: #ffffff;
       border: none;
-      border-radius: 999px;
-      padding: 16px 24px;
-      font-size: 16px;
+      border-radius: 14px;
+      padding: 16px;
+      font-size: 15px;
       font-weight: 800;
-      letter-spacing: 0.6px;
-      color: #05060b;
-      background: linear-gradient(90deg, #38bdf8, #00e5ff);
+      letter-spacing: 0.5px;
       cursor: pointer;
-      box-shadow: 0 0 24px rgba(0, 229, 255, 0.45);
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-      animation: pulse 2s infinite;
+      transition: opacity 0.2s ease, transform 0.1s ease;
     }
-    .cta-btn:active { transform: scale(0.97); }
-    .cta-btn:disabled { opacity: 0.7; cursor: wait; animation: none; }
-    @keyframes pulse {
-      0%, 100% { box-shadow: 0 0 18px rgba(0, 229, 255, 0.4); }
-      50% { box-shadow: 0 0 32px rgba(0, 229, 255, 0.75); }
+
+    .cta-btn:hover {
+      opacity: 0.92;
     }
-    .note {
-      font-size: 12px;
-      color: #64748b;
-      margin-top: 16px;
+
+    .cta-btn:active {
+      transform: scale(0.98);
     }
+
+    .cta-btn:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+
     .error {
       display: none;
-      margin-top: 12px;
-      font-size: 13px;
       color: #f87171;
+      font-size: 13px;
+      margin-top: 14px;
+    }
+
+    .note {
+      color: #64748b;
+      font-size: 12px;
+      margin-top: 16px;
     }
   </style>
 </head>
 <body>
+
   <div class="card">
     <div class="badge">Verified Channel</div>
     <h1>MARCO TOSS LINE</h1>
@@ -130,22 +142,61 @@
     </p>
 
     <div class="stats">
-      <div class="stat-item">
-        <div class="stat-num">FREE</div>
+      <div class="stat-box">
+        <div class="stat-value">FREE</div>
         <div class="stat-label">Instant Entry</div>
       </div>
-      <div class="stat-item">
-        <div class="stat-num">24/7</div>
+      <div class="stat-box">
+        <div class="stat-value">24/7</div>
         <div class="stat-label">Live Updates</div>
       </div>
-      <div class="stat-item">
-        <div class="stat-num">100%</div>
+      <div class="stat-box">
+        <div class="stat-value">100%</div>
         <div class="stat-label">Official</div>
       </div>
     </div>
 
-    <button id="joinBtn" class="cta-btn" onclick="joinTelegram()">
-      JOIN TELEGRAM NOW
-    </button>
+    <button id="joinBtn" class="cta-btn">JOIN TELEGRAM NOW</button>
     <div id="errorMsg" class="error">Something went wrong. Please try again.</div>
-    <p class="note">Tap the button above to request instant access
+    <p class="note">Tap the button above to request instant access</p>
+  </div>
+
+  <script>
+    const joinBtn = document.getElementById("joinBtn");
+    const errorMsg = document.getElementById("errorMsg");
+
+    joinBtn.addEventListener("click", async () => {
+      joinBtn.disabled = true;
+      joinBtn.textContent = "GENERATING LINK...";
+      errorMsg.style.display = "none";
+
+      try {
+        const response = await fetch("/api/create-invite", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json"
+          }
+        });
+
+        const data = await response.json();
+
+        // Checks common JSON keys returned by Telegram invite APIs
+        const inviteUrl = data.inviteLink || data.invite_link || data.link || data.url;
+
+        if (response.ok && inviteUrl) {
+          window.location.href = inviteUrl;
+        } else {
+          throw new Error(data.error || "Failed to generate invite link");
+        }
+      } catch (err) {
+        console.error("Invite Error:", err);
+        errorMsg.textContent = "Something went wrong. Please try again.";
+        errorMsg.style.display = "block";
+        joinBtn.disabled = false;
+        joinBtn.textContent = "JOIN TELEGRAM NOW";
+      }
+    });
+  </script>
+
+</body>
+</html>
